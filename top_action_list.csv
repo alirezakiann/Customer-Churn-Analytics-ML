@@ -1,0 +1,26 @@
+customerID,Contract,tenure,MonthlyCharges,Churn_Probability,Risk_Level
+4912-PIGUY,Month-to-month,1,84.6,0.8744,High Risk
+0021-IKXGC,Month-to-month,1,72.1,0.8549,High Risk
+1452-VOQCH,Month-to-month,1,75.1,0.8471,High Risk
+2254-DLXRI,Month-to-month,1,79.15,0.8452,High Risk
+3878-AVSOQ,Month-to-month,1,71.25,0.8399,High Risk
+2018-QKYGT,Month-to-month,1,81.05,0.8339,High Risk
+1941-HOSAM,Month-to-month,1,90.1,0.8316,High Risk
+7577-SWIFR,Month-to-month,1,89.25,0.8306,High Risk
+4273-MBHYA,Month-to-month,1,89.35,0.8297,High Risk
+7439-DKZTW,Month-to-month,1,80.55,0.8258,High Risk
+1628-BIZYP,Month-to-month,1,85.0,0.8127,High Risk
+5150-ITWWB,Month-to-month,3,94.85,0.8126,High Risk
+5542-TBBWB,Month-to-month,1,69.9,0.8116,High Risk
+4927-WWOOZ,Month-to-month,2,91.45,0.811,High Risk
+1393-IMKZG,Month-to-month,1,95.85,0.8101,High Risk
+2545-EBUPK,Month-to-month,2,84.05,0.8101,High Risk
+8309-IEYJD,Month-to-month,1,70.6,0.8075,High Risk
+3489-HHPFY,Month-to-month,2,84.05,0.8052,High Risk
+9605-WGJVW,Month-to-month,1,70.2,0.8015,High Risk
+3422-GALYP,Month-to-month,2,79.45,0.8006,High Risk
+9603-OAIHC,Month-to-month,1,70.05,0.7932,High Risk
+1746-TGTWV,Month-to-month,1,75.35,0.7925,High Risk
+4234-XTNEA,Month-to-month,2,79.95,0.7867,High Risk
+5043-TRZWM,Month-to-month,1,75.55,0.784,High Risk
+5032-MIYKT,Month-to-month,1,70.7,0.7753,High Risk
